@@ -1,0 +1,27 @@
+POST http://localhost:3000/products 
+content-type: application/json
+
+{
+    "title": "Cap",
+    "price": 500
+}
+
+###
+GET http://localhost:3000/products 
+
+###
+PUT http://localhost:3000/products/1769604114307
+content-type: application/json
+
+{
+    "title": "T-shirt",
+    "price": 500
+}
+
+###
+GET http://localhost:3000/products/1769604114307
+
+###
+DELETE  http://localhost:3000/products/1769604114307
+
+
